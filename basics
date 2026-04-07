@@ -1,0 +1,47 @@
+| Container       | Ordered?     | Unique elements? | Internal structure |
+| --------------- | ------------ | ---------------- | ------------------ |
+| `set`           | ✅ Yes        | ✅ Yes            | Red-Black Tree     |
+| `map`           | ✅ Yes (keys) | ✅ Keys unique    | Red-Black Tree     |
+| `unordered_set` | ❌ No         | ✅ Yes            | Hash Table         |
+| `unordered_map` | ❌ No         | ✅ Keys unique    | Hash Table         |
+
+
+unordered_map / unordered_set
+| Operation  | Complexity   |
+| ---------- | ------------ |
+| insert     | O(1) average |
+| search     | O(1) average |
+| delete     | O(1) average |
+| worst case | O(n)         |
+
+
+map / set
+| Operation | Complexity |
+| --------- | ---------- |
+| insert    | O(log n)   |
+| search    | O(log n)   |
+| delete    | O(log n)   |
+
+
+space all n 
+
+unordered_set / set
+if(s.find(x) != s.end())
+
+s.insert(10);
+
+Access via iterator:
+
+auto it = s.find(10);
+if(it != s.end())
+    cout << *it;
+
+unordered_map / map
+if(mp.find(key) != mp.end())
+Insert:
+   mp[key] = value;
+Access:
+   mp[key]
+
+unordered_*  → fast but risky (O(1) avg, O(n) worst)
+ordered      → slower but stable (O(log n) always)
